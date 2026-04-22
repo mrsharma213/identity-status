@@ -1,0 +1,1202 @@
+[
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "Health lunch check (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "Health lunch check (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "Health lunch check (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "Health lunch check (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "14:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "14:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "14:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "14:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "17:02 \u2014 Health dinner check (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "17:02 \u2014 Health dinner check (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "17:02 \u2014 Health dinner check (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T1:03:00-04:00",
+    "action": "17:02 \u2014 Health dinner check (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "Slack digest (2h scan)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "Slack digest (2h scan)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "Slack digest (2h scan)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "Slack digest (2h scan)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "18:30 \u2014 Email scan (cron) \u2014 \ud83d\udea8 URGENT FLAGGED",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "Action taken: \u2014 Sent alert to Jet Status bot. Nik needs to verify with Zurp partners (Troy, Dil,",
+    "category": "outbound",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "18:30 \u2014 Email scan (cron) \u2014 \ud83d\udea8 URGENT FLAGGED",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "Action taken: \u2014 Sent alert to Jet Status bot. Nik needs to verify with Zurp partners (Troy, Dil,",
+    "category": "outbound",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "18:30 \u2014 Email scan (cron) \u2014 \ud83d\udea8 URGENT FLAGGED",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "Action taken: \u2014 Sent alert to Jet Status bot. Nik needs to verify with Zurp partners (Troy, Dil,",
+    "category": "outbound",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "18:30 \u2014 Email scan (cron) \u2014 \ud83d\udea8 URGENT FLAGGED",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T17:15:00-04:00",
+    "action": "Action taken: \u2014 Sent alert to Jet Status bot. Nik needs to verify with Zurp partners (Troy, Dil,",
+    "category": "outbound",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "\ud83c\udf99\ufe0f Fireflies \u2014 Event @ Times Center (11:30 AM ET)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Sept 10th preferred \u2014 over Oct 28th (timing before Black Friday + discount eligibility)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Drive internal decision Sept 10 vs Oct 28 \u2192 loop back to Morgan ASAP (competing ",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Secure budget approval + date confirmation from EcomFounders leadership",
+    "category": "deploy",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Share prior event alcohol/liquor service insights w/ Morgan",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "\ud83c\udf99\ufe0f Fireflies \u2014 Event @ Times Center (11:30 AM ET)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Sept 10th preferred \u2014 over Oct 28th (timing before Black Friday + discount eligibility)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Drive internal decision Sept 10 vs Oct 28 \u2192 loop back to Morgan ASAP (competing ",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Secure budget approval + date confirmation from EcomFounders leadership",
+    "category": "deploy",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Share prior event alcohol/liquor service insights w/ Morgan",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "\ud83c\udf99\ufe0f Fireflies \u2014 Event @ Times Center (11:30 AM ET)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Sept 10th preferred \u2014 over Oct 28th (timing before Black Friday + discount eligibility)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Drive internal decision Sept 10 vs Oct 28 \u2192 loop back to Morgan ASAP (competing ",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Secure budget approval + date confirmation from EcomFounders leadership",
+    "category": "deploy",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Share prior event alcohol/liquor service insights w/ Morgan",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "\ud83c\udf99\ufe0f Fireflies \u2014 Event @ Times Center (11:30 AM ET)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Sept 10th preferred \u2014 over Oct 28th (timing before Black Friday + discount eligibility)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Drive internal decision Sept 10 vs Oct 28 \u2192 loop back to Morgan ASAP (competing ",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Secure budget approval + date confirmation from EcomFounders leadership",
+    "category": "deploy",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T12:30:00-04:00",
+    "action": "Rameez: \u2014 Share prior event alcohol/liquor service insights w/ Morgan",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T12:00:00-04:00",
+    "action": "08:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T12:00:00-04:00",
+    "action": "08:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T12:00:00-04:00",
+    "action": "08:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T12:00:00-04:00",
+    "action": "08:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T12:00:00-04:00",
+    "action": "09:00 \u2014 Fireflies check (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T12:00:00-04:00",
+    "action": "09:00 \u2014 Fireflies check (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T12:00:00-04:00",
+    "action": "09:00 \u2014 Fireflies check (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T12:00:00-04:00",
+    "action": "09:00 \u2014 Fireflies check (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-22T10:30:00-04:00",
+    "action": "Email Scan",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-22T10:30:00-04:00",
+    "action": "Email Scan",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-22T10:30:00-04:00",
+    "action": "Email Scan",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-22T10:30:00-04:00",
+    "action": "Email Scan",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Health Morning Check \u2014 8:00 AM (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Health crons now paused until Nik picks an option. \u2014 No more daily nudges.",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Health Morning Check \u2014 8:00 AM (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Health crons now paused until Nik picks an option. \u2014 No more daily nudges.",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Health Morning Check \u2014 8:00 AM (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Health crons now paused until Nik picks an option. \u2014 No more daily nudges.",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Health Morning Check \u2014 8:00 AM (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Health crons now paused until Nik picks an option. \u2014 No more daily nudges.",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "08:30 - Email scan (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "08:30 - Email scan (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "08:30 - Email scan (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "08:30 - Email scan (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Fireflies Check - 09:00 ET",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Fireflies Check - 09:00 ET",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Fireflies Check - 09:00 ET",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T12:00:00-04:00",
+    "action": "Fireflies Check - 09:00 ET",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email scan (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email scan (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email scan (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email scan (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email Scan - 12:30 PM ET",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Infrastructure Issues (noted 12:30 PM)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Heartbeat interval way too short \u2014 polls firing every 3 min instead of ~30 min between 12:04-12:30 PM",
+    "category": "check",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "pre-call-briefs cron erroring \u2014 \"Unsupported channel: telegram:jetstatus:direct:1984126761\". JetStatus routing n",
+    "category": "research",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Anthropic API access turned off \u2014 2 failed payments ($272.19 + $31.33). Needs card update (flagged in morning brie",
+    "category": "reminder",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email Scan - 12:30 PM ET",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Infrastructure Issues (noted 12:30 PM)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Heartbeat interval way too short \u2014 polls firing every 3 min instead of ~30 min between 12:04-12:30 PM",
+    "category": "check",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "pre-call-briefs cron erroring \u2014 \"Unsupported channel: telegram:jetstatus:direct:1984126761\". JetStatus routing n",
+    "category": "research",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Anthropic API access turned off \u2014 2 failed payments ($272.19 + $31.33). Needs card update (flagged in morning brie",
+    "category": "reminder",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email Scan - 12:30 PM ET",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Infrastructure Issues (noted 12:30 PM)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Heartbeat interval way too short \u2014 polls firing every 3 min instead of ~30 min between 12:04-12:30 PM",
+    "category": "check",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "pre-call-briefs cron erroring \u2014 \"Unsupported channel: telegram:jetstatus:direct:1984126761\". JetStatus routing n",
+    "category": "research",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Anthropic API access turned off \u2014 2 failed payments ($272.19 + $31.33). Needs card update (flagged in morning brie",
+    "category": "reminder",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email Scan - 12:30 PM ET",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Infrastructure Issues (noted 12:30 PM)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Heartbeat interval way too short \u2014 polls firing every 3 min instead of ~30 min between 12:04-12:30 PM",
+    "category": "check",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "pre-call-briefs cron erroring \u2014 \"Unsupported channel: telegram:jetstatus:direct:1984126761\". JetStatus routing n",
+    "category": "research",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Anthropic API access turned off \u2014 2 failed payments ($272.19 + $31.33). Needs card update (flagged in morning brie",
+    "category": "reminder",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "13:04 - Health Lunch Check (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "13:04 - Health Lunch Check (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "13:04 - Health Lunch Check (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "13:04 - Health Lunch Check (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email scan \u2014 14:30 ET",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email scan \u2014 14:30 ET",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email scan \u2014 14:30 ET",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Email scan \u2014 14:30 ET",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "After Ours Sync \u2014 Tue Apr 21, 2026 (2:07 PM ET, 40 min)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "28-day release cadence locked. \u2014 Next single target: **May 22, 2026**.",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Budget tiering: \u2014 $5K\u2013$20K per track based on performance signals \u2014 spend scales with traction.",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Content engine: \u2014 Brandon leads creative. 15\u201320 ideas per release, split IG + TikTok, with \"trial ",
+    "category": "content",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Studio goes live this week \u2014 production capacity unblocks faster content turns.",
+    "category": "content",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Shared events dashboard \u2014 to coordinate show bookings with content/release timing.",
+    "category": "content",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Bootleg/remix strategy \u2014 greenlit as an authentic promo lane (Brandon + Troy).",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Paul \u2014 Select next single by **Friday (Apr 24)** so content planning can start. Weigh i",
+    "category": "content",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Brandon \u2014 Once single is locked, 10\u201320 content ideas ready by next week. Needs 20-sec MP3 ",
+    "category": "content",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Minul \u2014 Fix Bandsintown login (add US location IDs, send screenshots to Tristin). Grant ",
+    "category": "fix",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Tristin \u2014 Help Minul on Bandsintown. Prep walkthrough on ManyChat/CoBrand for the team. Tr",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Nik \u2014 Share 2026 release calendar with Paul + Tristin. Send early MP3 snippet to Brand",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Troy \u2014 Send MP3 snippet. Collab with Brandon on bootleg/remix ideas.",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "After Ours Sync \u2014 Tue Apr 21, 2026 (2:07 PM ET, 40 min)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "28-day release cadence locked. \u2014 Next single target: **May 22, 2026**.",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Budget tiering: \u2014 $5K\u2013$20K per track based on performance signals \u2014 spend scales with traction.",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Content engine: \u2014 Brandon leads creative. 15\u201320 ideas per release, split IG + TikTok, with \"trial ",
+    "category": "content",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Studio goes live this week \u2014 production capacity unblocks faster content turns.",
+    "category": "content",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Shared events dashboard \u2014 to coordinate show bookings with content/release timing.",
+    "category": "content",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Bootleg/remix strategy \u2014 greenlit as an authentic promo lane (Brandon + Troy).",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Paul \u2014 Select next single by **Friday (Apr 24)** so content planning can start. Weigh i",
+    "category": "content",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Brandon \u2014 Once single is locked, 10\u201320 content ideas ready by next week. Needs 20-sec MP3 ",
+    "category": "content",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Minul \u2014 Fix Bandsintown login (add US location IDs, send screenshots to Tristin). Grant ",
+    "category": "fix",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Tristin \u2014 Help Minul on Bandsintown. Prep walkthrough on ManyChat/CoBrand for the team. Tr",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Nik \u2014 Share 2026 release calendar with Paul + Tristin. Send early MP3 snippet to Brand",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Troy \u2014 Send MP3 snippet. Collab with Brandon on bootleg/remix ideas.",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "After Ours Sync \u2014 Tue Apr 21, 2026 (2:07 PM ET, 40 min)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "28-day release cadence locked. \u2014 Next single target: **May 22, 2026**.",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Budget tiering: \u2014 $5K\u2013$20K per track based on performance signals \u2014 spend scales with traction.",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Content engine: \u2014 Brandon leads creative. 15\u201320 ideas per release, split IG + TikTok, with \"trial ",
+    "category": "content",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Studio goes live this week \u2014 production capacity unblocks faster content turns.",
+    "category": "content",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Shared events dashboard \u2014 to coordinate show bookings with content/release timing.",
+    "category": "content",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Bootleg/remix strategy \u2014 greenlit as an authentic promo lane (Brandon + Troy).",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Paul \u2014 Select next single by **Friday (Apr 24)** so content planning can start. Weigh i",
+    "category": "content",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Brandon \u2014 Once single is locked, 10\u201320 content ideas ready by next week. Needs 20-sec MP3 ",
+    "category": "content",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Minul \u2014 Fix Bandsintown login (add US location IDs, send screenshots to Tristin). Grant ",
+    "category": "fix",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Tristin \u2014 Help Minul on Bandsintown. Prep walkthrough on ManyChat/CoBrand for the team. Tr",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Nik \u2014 Share 2026 release calendar with Paul + Tristin. Send early MP3 snippet to Brand",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Troy \u2014 Send MP3 snippet. Collab with Brandon on bootleg/remix ideas.",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "After Ours Sync \u2014 Tue Apr 21, 2026 (2:07 PM ET, 40 min)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "28-day release cadence locked. \u2014 Next single target: **May 22, 2026**.",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Budget tiering: \u2014 $5K\u2013$20K per track based on performance signals \u2014 spend scales with traction.",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Content engine: \u2014 Brandon leads creative. 15\u201320 ideas per release, split IG + TikTok, with \"trial ",
+    "category": "content",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Studio goes live this week \u2014 production capacity unblocks faster content turns.",
+    "category": "content",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Shared events dashboard \u2014 to coordinate show bookings with content/release timing.",
+    "category": "content",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Bootleg/remix strategy \u2014 greenlit as an authentic promo lane (Brandon + Troy).",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Paul \u2014 Select next single by **Friday (Apr 24)** so content planning can start. Weigh i",
+    "category": "content",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Brandon \u2014 Once single is locked, 10\u201320 content ideas ready by next week. Needs 20-sec MP3 ",
+    "category": "content",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Minul \u2014 Fix Bandsintown login (add US location IDs, send screenshots to Tristin). Grant ",
+    "category": "fix",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Tristin \u2014 Help Minul on Bandsintown. Prep walkthrough on ManyChat/CoBrand for the team. Tr",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Nik \u2014 Share 2026 release calendar with Paul + Tristin. Send early MP3 snippet to Brand",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Troy \u2014 Send MP3 snippet. Collab with Brandon on bootleg/remix ideas.",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "16:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "16:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "16:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "16:30 \u2014 Email scan (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Health Dinner Check \u2014 17:02 ET (cron)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "No entries for today (2026-04-21) \u2014 . Last logged day: 2026-04-03.",
+    "category": "memory",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Health Dinner Check \u2014 17:02 ET (cron)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "No entries for today (2026-04-21) \u2014 . Last logged day: 2026-04-03.",
+    "category": "memory",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Health Dinner Check \u2014 17:02 ET (cron)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "No entries for today (2026-04-21) \u2014 . Last logged day: 2026-04-03.",
+    "category": "memory",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Health Dinner Check \u2014 17:02 ET (cron)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "No entries for today (2026-04-21) \u2014 . Last logged day: 2026-04-03.",
+    "category": "memory",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Slack Digest \u2014 17:15 ET (cron scan, last 2h)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#office-ops \u2014 Simon asked for office address \u2192 Dan answered (66 W Broadway, Fl 2). Dan confirm",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#office-ops \u2014 Minul `@channel` asking who's made payments to folks so he can update the dash. ",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#limitedsupply_hq \u2014 Rameez told someone \"good flag, let me circle back with the file.\"",
+    "category": "reminder",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#mpdm-nik--bradb--jon-1 \u2014 Nik himself replied re: Lunar site quote/designer partner.",
+    "category": "outbound",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "DM:Google Drive \u2014 Automated share notification.",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Slack Digest \u2014 17:15 ET (cron scan, last 2h)",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#office-ops \u2014 Simon asked for office address \u2192 Dan answered (66 W Broadway, Fl 2). Dan confirm",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#office-ops \u2014 Minul `@channel` asking who's made payments to folks so he can update the dash. ",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#limitedsupply_hq \u2014 Rameez told someone \"good flag, let me circle back with the file.\"",
+    "category": "reminder",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#mpdm-nik--bradb--jon-1 \u2014 Nik himself replied re: Lunar site quote/designer partner.",
+    "category": "outbound",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "DM:Google Drive \u2014 Automated share notification.",
+    "category": "other",
+    "bot": "macra"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Slack Digest \u2014 17:15 ET (cron scan, last 2h)",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#office-ops \u2014 Simon asked for office address \u2192 Dan answered (66 W Broadway, Fl 2). Dan confirm",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#office-ops \u2014 Minul `@channel` asking who's made payments to folks so he can update the dash. ",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#limitedsupply_hq \u2014 Rameez told someone \"good flag, let me circle back with the file.\"",
+    "category": "reminder",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#mpdm-nik--bradb--jon-1 \u2014 Nik himself replied re: Lunar site quote/designer partner.",
+    "category": "outbound",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "DM:Google Drive \u2014 Automated share notification.",
+    "category": "other",
+    "bot": "printingpress"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Slack Digest \u2014 17:15 ET (cron scan, last 2h)",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#office-ops \u2014 Simon asked for office address \u2192 Dan answered (66 W Broadway, Fl 2). Dan confirm",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#office-ops \u2014 Minul `@channel` asking who's made payments to folks so he can update the dash. ",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#limitedsupply_hq \u2014 Rameez told someone \"good flag, let me circle back with the file.\"",
+    "category": "reminder",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "#mpdm-nik--bradb--jon-1 \u2014 Nik himself replied re: Lunar site quote/designer partner.",
+    "category": "outbound",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "DM:Google Drive \u2014 Automated share notification.",
+    "category": "other",
+    "bot": "writer"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Zurp Check-In \u2014 Tue Apr 21, 2026 (1:30 PM ET)",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Refund policy set: \u2014 Charge customer $50 for charger use, refund battery fees once batteries are retu",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Tiered partner pricing: \u2014 Year 1 = 70/30 split, stepping to 50/50 by Year 3.",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Go-to-market shift: \u2014 Moving off mass email \u2192 targeted outreach through known contacts. Team to map pe",
+    "category": "outbound",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Shipment timeline: \u2014 New units land ~Apr 28, customs adds 7\u201310 days, so useable inventory ~May 10.",
+    "category": "deploy",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Referral program: \u2014 Framework being decided to formally onboard Santi and incentivize venue intros.",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Nik \u2014 Follow Nathan/Nowhere Thurs. Paperwork w/ Troy on Virgo licensing. Maintain/upda",
+    "category": "other",
+    "bot": "crm"
+  },
+  {
+    "ts": "2026-04-21T10:30:00-04:00",
+    "action": "Rameez \u2014 Compile + share venue contacts/logos to map known relationships. Share shipment ",
+    "category": "deploy",
+    "bot": "crm"
+  }
+]
